@@ -1,0 +1,64 @@
+.item-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+}
+
+.item-card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.item-card-content {
+  padding: 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.item-card-title {
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.item-card-category,
+.item-card-location,
+.item-card-date {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0.25rem 0;
+}
+
+.item-card-status {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+  align-self: flex-start;
+}
+
+.status-open {
+  background-color: #e7f7ec;
+  color: var(--success-color);
+}
+
+.status-resolved {
+  background-color: #f8f9fa;
+  color: var(--secondary-color);
+}
+
+.item-card-btn {
+  margin-top: auto;
+  width: 100%;
+}
